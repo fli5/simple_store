@@ -1,8 +1,8 @@
 <h1><%= @product.title %></h1>
-<section class="product">
 
-  <ul>
-    <li>price: <%= @product.price %></li>
-    <li>stock_quantity: <%= @product.stock_quantity %></li>
-  </ul>
-</section>
+<p><strong>Price:</strong> <%= number_to_currency(@product.price) %></p>
+<p><strong>Stock:</strong> <%= @product.stock_quantity %></p>
+<p><strong>Description:</strong> <%= @product.description %></p>
+<p><strong>Category:</strong> <%= @product.category.name if @product.category %></p>
+
+<%= link_to "Back to Products", products_path %>
