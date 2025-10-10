@@ -2,7 +2,8 @@ source "https://rubygems.org"
 
 # Faker
 gem "faker", git: "https://github.com/stympy/faker.git", branch: "main"
-
+# CSV
+gem "csv"
 # Bundle edge Rails instead: gem "rails", github: "rails/rails", branch: "main"
 gem "rails", "~> 8.0.3"
 # The modern asset pipeline for Rails [https://github.com/rails/propshaft]
